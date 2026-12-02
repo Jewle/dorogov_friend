@@ -1,0 +1,22 @@
+{
+  "type": "regular",
+  "P": [
+    2
+  ],
+  "G": [
+    2
+  ],
+  "topology": "Cooley_Tukey_in_time_Topology",
+  "matrices": [
+    [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ]
+  ]
+}

@@ -1,0 +1,341 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="880" height="552" viewBox="0 0 880 552" role="img" aria-label="Регулярная сеть" font-family="DejaVu Sans, sans-serif" fill="#24384c">
+  <title>Регулярная сеть</title>
+  <desc>Схема модулей регулярной сети; слоёв: 3, входов: 8, выходов: 8. Слои, модули и контакты нумеруются от 0.</desc>
+  <rect width="100%" height="100%" fill="white" />
+  <text x="24" y="28" dominant-baseline="middle" font-size="18">Регулярная сеть</text>
+  <text x="24" y="53" dominant-baseline="middle" font-size="12">Схема модулей · Входов: 8 · Выходов: 8</text>
+  <text x="24" y="77" dominant-baseline="middle" font-size="12">P = [2, 2, 2],  G = [2, 2, 2]</text>
+  <text x="24" y="101" dominant-baseline="middle" font-size="12">⟨u₀u₁u₂⟩ → ⟨v₀u₁u₂⟩ → ⟨v₀v₁u₂⟩ → ⟨v₀v₁v₂⟩</text>
+  <text x="70" y="136" dominant-baseline="middle" text-anchor="middle" font-size="14" font-weight="bold" fill="#264d75">Вход</text>
+  <text x="810" y="136" dominant-baseline="middle" text-anchor="middle" font-size="14" font-weight="bold" fill="#264d75">Выход</text>
+  <text x="255" y="136" dominant-baseline="middle" text-anchor="middle" font-size="14" font-weight="bold" fill="#264d75">Слой 0</text>
+  <text x="440" y="136" dominant-baseline="middle" text-anchor="middle" font-size="14" font-weight="bold" fill="#264d75">Слой 1</text>
+  <text x="625" y="136" dominant-baseline="middle" text-anchor="middle" font-size="14" font-weight="bold" fill="#264d75">Слой 2</text>
+  <g id="connections" stroke="#255c83" stroke-width="1" stroke-opacity="0.9" fill="none">
+    <line x1="70" y1="165" x2="217" y2="183.333" data-boundary="0" data-address="0" data-to-module="0" data-to-port="0" />
+    <line x1="70" y1="213" x2="217" y2="194.667" data-boundary="0" data-address="1" data-to-module="0" data-to-port="1" />
+    <line x1="70" y1="261" x2="217" y2="279.333" data-boundary="0" data-address="2" data-to-module="1" data-to-port="0" />
+    <line x1="70" y1="309" x2="217" y2="290.667" data-boundary="0" data-address="3" data-to-module="1" data-to-port="1" />
+    <line x1="70" y1="357" x2="217" y2="375.333" data-boundary="0" data-address="4" data-to-module="2" data-to-port="0" />
+    <line x1="70" y1="405" x2="217" y2="386.667" data-boundary="0" data-address="5" data-to-module="2" data-to-port="1" />
+    <line x1="70" y1="453" x2="217" y2="471.333" data-boundary="0" data-address="6" data-to-module="3" data-to-port="0" />
+    <line x1="70" y1="501" x2="217" y2="482.667" data-boundary="0" data-address="7" data-to-module="3" data-to-port="1" />
+    <line x1="293" y1="183.333" x2="402" y2="183.333" data-boundary="1" data-address="0" data-from-module="0" data-from-port="0" data-to-module="0" data-to-port="0" />
+    <line x1="293" y1="194.667" x2="402" y2="279.333" data-boundary="1" data-address="1" data-from-module="0" data-from-port="1" data-to-module="1" data-to-port="0" />
+    <line x1="293" y1="279.333" x2="402" y2="194.667" data-boundary="1" data-address="2" data-from-module="1" data-from-port="0" data-to-module="0" data-to-port="1" />
+    <line x1="293" y1="290.667" x2="402" y2="290.667" data-boundary="1" data-address="3" data-from-module="1" data-from-port="1" data-to-module="1" data-to-port="1" />
+    <line x1="293" y1="375.333" x2="402" y2="375.333" data-boundary="1" data-address="4" data-from-module="2" data-from-port="0" data-to-module="2" data-to-port="0" />
+    <line x1="293" y1="386.667" x2="402" y2="471.333" data-boundary="1" data-address="5" data-from-module="2" data-from-port="1" data-to-module="3" data-to-port="0" />
+    <line x1="293" y1="471.333" x2="402" y2="386.667" data-boundary="1" data-address="6" data-from-module="3" data-from-port="0" data-to-module="2" data-to-port="1" />
+    <line x1="293" y1="482.667" x2="402" y2="482.667" data-boundary="1" data-address="7" data-from-module="3" data-from-port="1" data-to-module="3" data-to-port="1" />
+    <line x1="478" y1="183.333" x2="587" y2="183.333" data-boundary="2" data-address="0" data-from-module="0" data-from-port="0" data-to-module="0" data-to-port="0" />
+    <line x1="478" y1="194.667" x2="587" y2="375.333" data-boundary="2" data-address="2" data-from-module="0" data-from-port="1" data-to-module="2" data-to-port="0" />
+    <line x1="478" y1="279.333" x2="587" y2="279.333" data-boundary="2" data-address="1" data-from-module="1" data-from-port="0" data-to-module="1" data-to-port="0" />
+    <line x1="478" y1="290.667" x2="587" y2="471.333" data-boundary="2" data-address="3" data-from-module="1" data-from-port="1" data-to-module="3" data-to-port="0" />
+    <line x1="478" y1="375.333" x2="587" y2="194.667" data-boundary="2" data-address="4" data-from-module="2" data-from-port="0" data-to-module="0" data-to-port="1" />
+    <line x1="478" y1="386.667" x2="587" y2="386.667" data-boundary="2" data-address="6" data-from-module="2" data-from-port="1" data-to-module="2" data-to-port="1" />
+    <line x1="478" y1="471.333" x2="587" y2="290.667" data-boundary="2" data-address="5" data-from-module="3" data-from-port="0" data-to-module="1" data-to-port="1" />
+    <line x1="478" y1="482.667" x2="587" y2="482.667" data-boundary="2" data-address="7" data-from-module="3" data-from-port="1" data-to-module="3" data-to-port="1" />
+    <line x1="663" y1="183.333" x2="810" y2="165" data-boundary="3" data-address="0" data-from-module="0" data-from-port="0" />
+    <line x1="663" y1="194.667" x2="810" y2="357" data-boundary="3" data-address="4" data-from-module="0" data-from-port="1" />
+    <line x1="663" y1="279.333" x2="810" y2="213" data-boundary="3" data-address="1" data-from-module="1" data-from-port="0" />
+    <line x1="663" y1="290.667" x2="810" y2="405" data-boundary="3" data-address="5" data-from-module="1" data-from-port="1" />
+    <line x1="663" y1="375.333" x2="810" y2="261" data-boundary="3" data-address="2" data-from-module="2" data-from-port="0" />
+    <line x1="663" y1="386.667" x2="810" y2="453" data-boundary="3" data-address="6" data-from-module="2" data-from-port="1" />
+    <line x1="663" y1="471.333" x2="810" y2="309" data-boundary="3" data-address="3" data-from-module="3" data-from-port="0" />
+    <line x1="663" y1="482.667" x2="810" y2="501" data-boundary="3" data-address="7" data-from-module="3" data-from-port="1" />
+  </g>
+  <g id="modules">
+    <g id="m0-0" data-layer="0" data-module="0">
+      <title>Слой 0, модуль 0: 2 → 2</title>
+      <rect x="217" y="172" width="76" height="34" fill="#edf3fa" stroke="#76527e" stroke-width="1.4" />
+      <text x="255" y="189" dominant-baseline="middle" text-anchor="middle" font-size="14" font-family="DejaVu Sans Mono, monospace">0, 0</text>
+      <circle cx="217" cy="183.333" r="4" fill="#087f8c" data-kind="input" data-port="0" data-address="0">
+        <title>Вход 0, контакт 0</title>
+      </circle>
+      <circle cx="217" cy="194.667" r="4" fill="#087f8c" data-kind="input" data-port="1" data-address="1">
+        <title>Вход 1, контакт 1</title>
+      </circle>
+      <circle cx="293" cy="183.333" r="4" fill="#c56535" data-kind="output" data-port="0" data-address="0">
+        <title>Выход 0, контакт 0</title>
+      </circle>
+      <circle cx="293" cy="194.667" r="4" fill="#c56535" data-kind="output" data-port="1" data-address="1">
+        <title>Выход 1, контакт 1</title>
+      </circle>
+    </g>
+    <g id="m0-1" data-layer="0" data-module="1">
+      <title>Слой 0, модуль 1: 2 → 2</title>
+      <rect x="217" y="268" width="76" height="34" fill="#edf3fa" stroke="#76527e" stroke-width="1.4" />
+      <text x="255" y="285" dominant-baseline="middle" text-anchor="middle" font-size="14" font-family="DejaVu Sans Mono, monospace">0, 1</text>
+      <circle cx="217" cy="279.333" r="4" fill="#087f8c" data-kind="input" data-port="0" data-address="2">
+        <title>Вход 0, контакт 2</title>
+      </circle>
+      <circle cx="217" cy="290.667" r="4" fill="#087f8c" data-kind="input" data-port="1" data-address="3">
+        <title>Вход 1, контакт 3</title>
+      </circle>
+      <circle cx="293" cy="279.333" r="4" fill="#c56535" data-kind="output" data-port="0" data-address="2">
+        <title>Выход 0, контакт 2</title>
+      </circle>
+      <circle cx="293" cy="290.667" r="4" fill="#c56535" data-kind="output" data-port="1" data-address="3">
+        <title>Выход 1, контакт 3</title>
+      </circle>
+    </g>
+    <g id="m0-2" data-layer="0" data-module="2">
+      <title>Слой 0, модуль 2: 2 → 2</title>
+      <rect x="217" y="364" width="76" height="34" fill="#edf3fa" stroke="#76527e" stroke-width="1.4" />
+      <text x="255" y="381" dominant-baseline="middle" text-anchor="middle" font-size="14" font-family="DejaVu Sans Mono, monospace">0, 2</text>
+      <circle cx="217" cy="375.333" r="4" fill="#087f8c" data-kind="input" data-port="0" data-address="4">
+        <title>Вход 0, контакт 4</title>
+      </circle>
+      <circle cx="217" cy="386.667" r="4" fill="#087f8c" data-kind="input" data-port="1" data-address="5">
+        <title>Вход 1, контакт 5</title>
+      </circle>
+      <circle cx="293" cy="375.333" r="4" fill="#c56535" data-kind="output" data-port="0" data-address="4">
+        <title>Выход 0, контакт 4</title>
+      </circle>
+      <circle cx="293" cy="386.667" r="4" fill="#c56535" data-kind="output" data-port="1" data-address="5">
+        <title>Выход 1, контакт 5</title>
+      </circle>
+    </g>
+    <g id="m0-3" data-layer="0" data-module="3">
+      <title>Слой 0, модуль 3: 2 → 2</title>
+      <rect x="217" y="460" width="76" height="34" fill="#edf3fa" stroke="#76527e" stroke-width="1.4" />
+      <text x="255" y="477" dominant-baseline="middle" text-anchor="middle" font-size="14" font-family="DejaVu Sans Mono, monospace">0, 3</text>
+      <circle cx="217" cy="471.333" r="4" fill="#087f8c" data-kind="input" data-port="0" data-address="6">
+        <title>Вход 0, контакт 6</title>
+      </circle>
+      <circle cx="217" cy="482.667" r="4" fill="#087f8c" data-kind="input" data-port="1" data-address="7">
+        <title>Вход 1, контакт 7</title>
+      </circle>
+      <circle cx="293" cy="471.333" r="4" fill="#c56535" data-kind="output" data-port="0" data-address="6">
+        <title>Выход 0, контакт 6</title>
+      </circle>
+      <circle cx="293" cy="482.667" r="4" fill="#c56535" data-kind="output" data-port="1" data-address="7">
+        <title>Выход 1, контакт 7</title>
+      </circle>
+    </g>
+    <g id="m1-0" data-layer="1" data-module="0">
+      <title>Слой 1, модуль 0: 2 → 2</title>
+      <rect x="402" y="172" width="76" height="34" fill="#edf3fa" stroke="#76527e" stroke-width="1.4" />
+      <text x="440" y="189" dominant-baseline="middle" text-anchor="middle" font-size="14" font-family="DejaVu Sans Mono, monospace">1, 0</text>
+      <circle cx="402" cy="183.333" r="4" fill="#087f8c" data-kind="input" data-port="0" data-address="0">
+        <title>Вход 0, контакт 0</title>
+      </circle>
+      <circle cx="402" cy="194.667" r="4" fill="#087f8c" data-kind="input" data-port="1" data-address="2">
+        <title>Вход 1, контакт 2</title>
+      </circle>
+      <circle cx="478" cy="183.333" r="4" fill="#c56535" data-kind="output" data-port="0" data-address="0">
+        <title>Выход 0, контакт 0</title>
+      </circle>
+      <circle cx="478" cy="194.667" r="4" fill="#c56535" data-kind="output" data-port="1" data-address="2">
+        <title>Выход 1, контакт 2</title>
+      </circle>
+    </g>
+    <g id="m1-1" data-layer="1" data-module="1">
+      <title>Слой 1, модуль 1: 2 → 2</title>
+      <rect x="402" y="268" width="76" height="34" fill="#edf3fa" stroke="#76527e" stroke-width="1.4" />
+      <text x="440" y="285" dominant-baseline="middle" text-anchor="middle" font-size="14" font-family="DejaVu Sans Mono, monospace">1, 1</text>
+      <circle cx="402" cy="279.333" r="4" fill="#087f8c" data-kind="input" data-port="0" data-address="1">
+        <title>Вход 0, контакт 1</title>
+      </circle>
+      <circle cx="402" cy="290.667" r="4" fill="#087f8c" data-kind="input" data-port="1" data-address="3">
+        <title>Вход 1, контакт 3</title>
+      </circle>
+      <circle cx="478" cy="279.333" r="4" fill="#c56535" data-kind="output" data-port="0" data-address="1">
+        <title>Выход 0, контакт 1</title>
+      </circle>
+      <circle cx="478" cy="290.667" r="4" fill="#c56535" data-kind="output" data-port="1" data-address="3">
+        <title>Выход 1, контакт 3</title>
+      </circle>
+    </g>
+    <g id="m1-2" data-layer="1" data-module="2">
+      <title>Слой 1, модуль 2: 2 → 2</title>
+      <rect x="402" y="364" width="76" height="34" fill="#edf3fa" stroke="#76527e" stroke-width="1.4" />
+      <text x="440" y="381" dominant-baseline="middle" text-anchor="middle" font-size="14" font-family="DejaVu Sans Mono, monospace">1, 2</text>
+      <circle cx="402" cy="375.333" r="4" fill="#087f8c" data-kind="input" data-port="0" data-address="4">
+        <title>Вход 0, контакт 4</title>
+      </circle>
+      <circle cx="402" cy="386.667" r="4" fill="#087f8c" data-kind="input" data-port="1" data-address="6">
+        <title>Вход 1, контакт 6</title>
+      </circle>
+      <circle cx="478" cy="375.333" r="4" fill="#c56535" data-kind="output" data-port="0" data-address="4">
+        <title>Выход 0, контакт 4</title>
+      </circle>
+      <circle cx="478" cy="386.667" r="4" fill="#c56535" data-kind="output" data-port="1" data-address="6">
+        <title>Выход 1, контакт 6</title>
+      </circle>
+    </g>
+    <g id="m1-3" data-layer="1" data-module="3">
+      <title>Слой 1, модуль 3: 2 → 2</title>
+      <rect x="402" y="460" width="76" height="34" fill="#edf3fa" stroke="#76527e" stroke-width="1.4" />
+      <text x="440" y="477" dominant-baseline="middle" text-anchor="middle" font-size="14" font-family="DejaVu Sans Mono, monospace">1, 3</text>
+      <circle cx="402" cy="471.333" r="4" fill="#087f8c" data-kind="input" data-port="0" data-address="5">
+        <title>Вход 0, контакт 5</title>
+      </circle>
+      <circle cx="402" cy="482.667" r="4" fill="#087f8c" data-kind="input" data-port="1" data-address="7">
+        <title>Вход 1, контакт 7</title>
+      </circle>
+      <circle cx="478" cy="471.333" r="4" fill="#c56535" data-kind="output" data-port="0" data-address="5">
+        <title>Выход 0, контакт 5</title>
+      </circle>
+      <circle cx="478" cy="482.667" r="4" fill="#c56535" data-kind="output" data-port="1" data-address="7">
+        <title>Выход 1, контакт 7</title>
+      </circle>
+    </g>
+    <g id="m2-0" data-layer="2" data-module="0">
+      <title>Слой 2, модуль 0: 2 → 2</title>
+      <rect x="587" y="172" width="76" height="34" fill="#edf3fa" stroke="#76527e" stroke-width="1.4" />
+      <text x="625" y="189" dominant-baseline="middle" text-anchor="middle" font-size="14" font-family="DejaVu Sans Mono, monospace">2, 0</text>
+      <circle cx="587" cy="183.333" r="4" fill="#087f8c" data-kind="input" data-port="0" data-address="0">
+        <title>Вход 0, контакт 0</title>
+      </circle>
+      <circle cx="587" cy="194.667" r="4" fill="#087f8c" data-kind="input" data-port="1" data-address="4">
+        <title>Вход 1, контакт 4</title>
+      </circle>
+      <circle cx="663" cy="183.333" r="4" fill="#c56535" data-kind="output" data-port="0" data-address="0">
+        <title>Выход 0, контакт 0</title>
+      </circle>
+      <circle cx="663" cy="194.667" r="4" fill="#c56535" data-kind="output" data-port="1" data-address="4">
+        <title>Выход 1, контакт 4</title>
+      </circle>
+    </g>
+    <g id="m2-1" data-layer="2" data-module="1">
+      <title>Слой 2, модуль 1: 2 → 2</title>
+      <rect x="587" y="268" width="76" height="34" fill="#edf3fa" stroke="#76527e" stroke-width="1.4" />
+      <text x="625" y="285" dominant-baseline="middle" text-anchor="middle" font-size="14" font-family="DejaVu Sans Mono, monospace">2, 1</text>
+      <circle cx="587" cy="279.333" r="4" fill="#087f8c" data-kind="input" data-port="0" data-address="1">
+        <title>Вход 0, контакт 1</title>
+      </circle>
+      <circle cx="587" cy="290.667" r="4" fill="#087f8c" data-kind="input" data-port="1" data-address="5">
+        <title>Вход 1, контакт 5</title>
+      </circle>
+      <circle cx="663" cy="279.333" r="4" fill="#c56535" data-kind="output" data-port="0" data-address="1">
+        <title>Выход 0, контакт 1</title>
+      </circle>
+      <circle cx="663" cy="290.667" r="4" fill="#c56535" data-kind="output" data-port="1" data-address="5">
+        <title>Выход 1, контакт 5</title>
+      </circle>
+    </g>
+    <g id="m2-2" data-layer="2" data-module="2">
+      <title>Слой 2, модуль 2: 2 → 2</title>
+      <rect x="587" y="364" width="76" height="34" fill="#edf3fa" stroke="#76527e" stroke-width="1.4" />
+      <text x="625" y="381" dominant-baseline="middle" text-anchor="middle" font-size="14" font-family="DejaVu Sans Mono, monospace">2, 2</text>
+      <circle cx="587" cy="375.333" r="4" fill="#087f8c" data-kind="input" data-port="0" data-address="2">
+        <title>Вход 0, контакт 2</title>
+      </circle>
+      <circle cx="587" cy="386.667" r="4" fill="#087f8c" data-kind="input" data-port="1" data-address="6">
+        <title>Вход 1, контакт 6</title>
+      </circle>
+      <circle cx="663" cy="375.333" r="4" fill="#c56535" data-kind="output" data-port="0" data-address="2">
+        <title>Выход 0, контакт 2</title>
+      </circle>
+      <circle cx="663" cy="386.667" r="4" fill="#c56535" data-kind="output" data-port="1" data-address="6">
+        <title>Выход 1, контакт 6</title>
+      </circle>
+    </g>
+    <g id="m2-3" data-layer="2" data-module="3">
+      <title>Слой 2, модуль 3: 2 → 2</title>
+      <rect x="587" y="460" width="76" height="34" fill="#edf3fa" stroke="#76527e" stroke-width="1.4" />
+      <text x="625" y="477" dominant-baseline="middle" text-anchor="middle" font-size="14" font-family="DejaVu Sans Mono, monospace">2, 3</text>
+      <circle cx="587" cy="471.333" r="4" fill="#087f8c" data-kind="input" data-port="0" data-address="3">
+        <title>Вход 0, контакт 3</title>
+      </circle>
+      <circle cx="587" cy="482.667" r="4" fill="#087f8c" data-kind="input" data-port="1" data-address="7">
+        <title>Вход 1, контакт 7</title>
+      </circle>
+      <circle cx="663" cy="471.333" r="4" fill="#c56535" data-kind="output" data-port="0" data-address="3">
+        <title>Выход 0, контакт 3</title>
+      </circle>
+      <circle cx="663" cy="482.667" r="4" fill="#c56535" data-kind="output" data-port="1" data-address="7">
+        <title>Выход 1, контакт 7</title>
+      </circle>
+    </g>
+  </g>
+  <circle cx="70" cy="528" r="4" fill="#087f8c" />
+  <text x="80" y="528" dominant-baseline="middle" font-size="12">Вход модуля</text>
+  <circle cx="255" cy="528" r="4" fill="#c56535" />
+  <text x="265" y="528" dominant-baseline="middle" font-size="12">Выход модуля</text>
+  <g id="contacts" fill="white" stroke="#396a9c" stroke-width="1.3">
+    <g id="b0-0" data-boundary="0" data-address="0">
+      <title>Контакт 0, граница 0</title>
+      <circle cx="70" cy="165" r="5.5" />
+      <text x="58" y="165" dominant-baseline="middle" text-anchor="end" font-size="12" fill="#24384c" stroke="none">0</text>
+    </g>
+    <g id="b0-1" data-boundary="0" data-address="1">
+      <title>Контакт 1, граница 0</title>
+      <circle cx="70" cy="213" r="5.5" />
+      <text x="58" y="213" dominant-baseline="middle" text-anchor="end" font-size="12" fill="#24384c" stroke="none">1</text>
+    </g>
+    <g id="b0-2" data-boundary="0" data-address="2">
+      <title>Контакт 2, граница 0</title>
+      <circle cx="70" cy="261" r="5.5" />
+      <text x="58" y="261" dominant-baseline="middle" text-anchor="end" font-size="12" fill="#24384c" stroke="none">2</text>
+    </g>
+    <g id="b0-3" data-boundary="0" data-address="3">
+      <title>Контакт 3, граница 0</title>
+      <circle cx="70" cy="309" r="5.5" />
+      <text x="58" y="309" dominant-baseline="middle" text-anchor="end" font-size="12" fill="#24384c" stroke="none">3</text>
+    </g>
+    <g id="b0-4" data-boundary="0" data-address="4">
+      <title>Контакт 4, граница 0</title>
+      <circle cx="70" cy="357" r="5.5" />
+      <text x="58" y="357" dominant-baseline="middle" text-anchor="end" font-size="12" fill="#24384c" stroke="none">4</text>
+    </g>
+    <g id="b0-5" data-boundary="0" data-address="5">
+      <title>Контакт 5, граница 0</title>
+      <circle cx="70" cy="405" r="5.5" />
+      <text x="58" y="405" dominant-baseline="middle" text-anchor="end" font-size="12" fill="#24384c" stroke="none">5</text>
+    </g>
+    <g id="b0-6" data-boundary="0" data-address="6">
+      <title>Контакт 6, граница 0</title>
+      <circle cx="70" cy="453" r="5.5" />
+      <text x="58" y="453" dominant-baseline="middle" text-anchor="end" font-size="12" fill="#24384c" stroke="none">6</text>
+    </g>
+    <g id="b0-7" data-boundary="0" data-address="7">
+      <title>Контакт 7, граница 0</title>
+      <circle cx="70" cy="501" r="5.5" />
+      <text x="58" y="501" dominant-baseline="middle" text-anchor="end" font-size="12" fill="#24384c" stroke="none">7</text>
+    </g>
+    <g id="b3-0" data-boundary="3" data-address="0">
+      <title>Контакт 0, граница 3</title>
+      <circle cx="810" cy="165" r="5.5" />
+      <text x="822" y="165" dominant-baseline="middle" text-anchor="start" font-size="12" fill="#24384c" stroke="none">0</text>
+    </g>
+    <g id="b3-1" data-boundary="3" data-address="1">
+      <title>Контакт 1, граница 3</title>
+      <circle cx="810" cy="213" r="5.5" />
+      <text x="822" y="213" dominant-baseline="middle" text-anchor="start" font-size="12" fill="#24384c" stroke="none">1</text>
+    </g>
+    <g id="b3-2" data-boundary="3" data-address="2">
+      <title>Контакт 2, граница 3</title>
+      <circle cx="810" cy="261" r="5.5" />
+      <text x="822" y="261" dominant-baseline="middle" text-anchor="start" font-size="12" fill="#24384c" stroke="none">2</text>
+    </g>
+    <g id="b3-3" data-boundary="3" data-address="3">
+      <title>Контакт 3, граница 3</title>
+      <circle cx="810" cy="309" r="5.5" />
+      <text x="822" y="309" dominant-baseline="middle" text-anchor="start" font-size="12" fill="#24384c" stroke="none">3</text>
+    </g>
+    <g id="b3-4" data-boundary="3" data-address="4">
+      <title>Контакт 4, граница 3</title>
+      <circle cx="810" cy="357" r="5.5" />
+      <text x="822" y="357" dominant-baseline="middle" text-anchor="start" font-size="12" fill="#24384c" stroke="none">4</text>
+    </g>
+    <g id="b3-5" data-boundary="3" data-address="5">
+      <title>Контакт 5, граница 3</title>
+      <circle cx="810" cy="405" r="5.5" />
+      <text x="822" y="405" dominant-baseline="middle" text-anchor="start" font-size="12" fill="#24384c" stroke="none">5</text>
+    </g>
+    <g id="b3-6" data-boundary="3" data-address="6">
+      <title>Контакт 6, граница 3</title>
+      <circle cx="810" cy="453" r="5.5" />
+      <text x="822" y="453" dominant-baseline="middle" text-anchor="start" font-size="12" fill="#24384c" stroke="none">6</text>
+    </g>
+    <g id="b3-7" data-boundary="3" data-address="7">
+      <title>Контакт 7, граница 3</title>
+      <circle cx="810" cy="501" r="5.5" />
+      <text x="822" y="501" dominant-baseline="middle" text-anchor="start" font-size="12" fill="#24384c" stroke="none">7</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,39 @@
+[project]
+name = "dorogov-python"
+version = "0.2.0"
+description = "Basic self-similar network topology and fast transforms from A. Yu. Dorogov"
+readme = "README.md"
+authors = [
+    { name = "Ivan Slepovichev", email = "gurgutan@yandex.ru" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "numpy>=2.5.4",
+    "scipy>=1.18.1",
+]
+
+[project.scripts]
+dorogov-python = "ffn.demo:main"
+
+[build-system]
+requires = ["uv_build>=0.13.6,<0.14.0"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-name = "ffn"
+
+[tool.ruff]
+line-length = 88
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "ruff>=0.17.3",
+    "ty>=0.0.94",
+]
